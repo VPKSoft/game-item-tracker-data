@@ -2,11 +2,11 @@
   "format": "game-item-tracker/template",
   "schemaVersion": 1,
   "templateId": "5b0e6a59-3a43-4c2a-9a0f-6f1a4c1f7e10",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "game": "Palia",
   "name": "Palia – Floors",
   "description": "The floors of Palia, by where they come from. Each floor is obtained once.",
-  "updatedAt": "2026-11-26T17:58:49.061Z",
+  "updatedAt": "2026-12-09T07:13:33.821Z",
   "attributeDefs": [],
   "counterDefs": [
     {
@@ -634,8 +634,8 @@
     "fe525a344b4d56568350d0e92e25b276": "data:image/webp;base64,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"
   },
   "source": {
-    "name": "Palia Wiki (palia.wiki.gg)",
-    "url": "https://palia.wiki.gg/wiki/Flooring",
+    "name": "Palia Wiki (paliawiki.org)",
+    "url": "https://paliawiki.org/-/Flooring",
     "license": "CC BY-SA 4.0; game assets © Singularity 6"
   }
 }

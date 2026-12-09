@@ -2,11 +2,11 @@
   "format": "game-item-tracker/template",
   "schemaVersion": 1,
   "templateId": "5b0e6a59-3a43-4c2a-9a0f-6f1a4c1f7e0b",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "game": "Palia",
   "name": "Palia – Royal Highlands Artifacts Bundle",
   "description": "The Royal Highlands artifacts of Palia, by collection and artifact. Each piece is placed in its bundle once.",
-  "updatedAt": "2026-11-16T11:35:51.460Z",
+  "updatedAt": "2026-12-09T07:12:47.906Z",
   "attributeDefs": [],
   "counterDefs": [
     {
@@ -687,8 +687,8 @@
     "ee2611b701c364a602988da31cb82a85": "data:image/webp;base64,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"
   },
   "source": {
-    "name": "Palia Wiki (palia.wiki.gg)",
-    "url": "https://palia.wiki.gg/wiki/Artifact_Bundles",
+    "name": "Palia Wiki (paliawiki.org)",
+    "url": "https://paliawiki.org/-/Artifact_Bundles",
     "license": "CC BY-SA 4.0; game assets © Singularity 6"
   }
 }

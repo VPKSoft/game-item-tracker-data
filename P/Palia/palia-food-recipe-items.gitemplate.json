@@ -2,11 +2,11 @@
   "format": "game-item-tracker/template",
   "schemaVersion": 1,
   "templateId": "5b0e6a59-3a43-4c2a-9a0f-6f1a4c1f7e12",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "game": "Palia",
   "name": "Palia – Food Recipe Items",
   "description": "The ingredients of the food recipes of Palia. Common ones are needed by several recipes, special ones by a single recipe.",
-  "updatedAt": "2026-11-27T08:27:48.244Z",
+  "updatedAt": "2026-12-09T07:13:32.280Z",
   "attributeDefs": [],
   "counterDefs": [
     {
@@ -1365,8 +1365,8 @@
     "f775f06dc4db7552d910bbafe1860c20": "data:image/webp;base64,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"
   },
   "source": {
-    "name": "Palia Wiki (palia.wiki.gg)",
-    "url": "https://palia.wiki.gg/wiki/Category:Recipes",
+    "name": "Palia Wiki (paliawiki.org)",
+    "url": "https://paliawiki.org/-/Category:Recipes",
     "license": "CC BY-SA 4.0; game assets © Singularity 6"
   },
   "defaultCategoryId": "common"

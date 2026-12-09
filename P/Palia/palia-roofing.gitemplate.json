@@ -2,11 +2,11 @@
   "format": "game-item-tracker/template",
   "schemaVersion": 1,
   "templateId": "5b0e6a59-3a43-4c2a-9a0f-6f1a4c1f7e11",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "game": "Palia",
   "name": "Palia – Roofing",
   "description": "The roofing of Palia (roofs, chimneys, ivy, …), by where it comes from. Each piece is obtained once.",
-  "updatedAt": "2026-11-26T18:46:11.679Z",
+  "updatedAt": "2026-12-09T07:13:34.386Z",
   "attributeDefs": [],
   "counterDefs": [
     {
@@ -432,8 +432,8 @@
     "fbdd8f52a33df5ac98d3f318fe5455f3": "data:image/webp;base64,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"
   },
   "source": {
-    "name": "Palia Wiki (palia.wiki.gg)",
-    "url": "https://palia.wiki.gg/wiki/Roofing",
+    "name": "Palia Wiki (paliawiki.org)",
+    "url": "https://paliawiki.org/-/Roofing",
     "license": "CC BY-SA 4.0; game assets © Singularity 6"
   }
 }
