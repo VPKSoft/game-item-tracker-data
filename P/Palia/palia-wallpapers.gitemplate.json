@@ -2,11 +2,11 @@
   "format": "game-item-tracker/template",
   "schemaVersion": 1,
   "templateId": "5b0e6a59-3a43-4c2a-9a0f-6f1a4c1f7e0f",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "game": "Palia",
   "name": "Palia – Wallpapers",
   "description": "The wallpapers of Palia, by where they come from. Each wallpaper is obtained once.",
-  "updatedAt": "2026-11-26T17:38:47.573Z",
+  "updatedAt": "2026-12-09T06:46:18.281Z",
   "attributeDefs": [],
   "counterDefs": [
     {
@@ -1264,7 +1264,10 @@
       "tags": [
         "Source: Home Tours Store"
       ],
-      "imageId": "32b4577951fe9b6535299c09bd882672"
+      "imageId": "32b4577951fe9b6535299c09bd882672",
+      "aliases": [
+        "Umbral Beadboard Wallpaper"
+      ]
     },
     {
       "id": "under-the-sea-wallpaper",
@@ -1574,8 +1577,8 @@
     "fc2c0cffff0dfe840c3420b9605786e2": "data:image/webp;base64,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"
   },
   "source": {
-    "name": "Palia Wiki (palia.wiki.gg)",
-    "url": "https://palia.wiki.gg/wiki/Wallpaper",
+    "name": "Palia Wiki (paliawiki.org)",
+    "url": "https://paliawiki.org/-/Wallpaper",
     "license": "CC BY-SA 4.0; game assets © Singularity 6"
   }
 }

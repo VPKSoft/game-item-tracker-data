@@ -2,11 +2,11 @@
   "format": "game-item-tracker/template",
   "schemaVersion": 1,
   "templateId": "5b0e6a59-3a43-4c2a-9a0f-6f1a4c1f7e0d",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "game": "Palia",
   "name": "Palia – Tints",
   "description": "The tints of Palia and their ingredients. Tick Acquired for the recipes you know, set To craft on the tints you want, and the Materials list shows the ingredients to gather.",
-  "updatedAt": "2026-11-20T10:44:11.353Z",
+  "updatedAt": "2026-12-09T06:45:33.593Z",
   "attributeDefs": [],
   "counterDefs": [
     {
@@ -697,7 +697,10 @@
         "blue-crab": 5,
         "banshee-beetle": 2
       },
-      "imageId": "8ad8c23895e50309a07fb411cec7f1ae"
+      "imageId": "8ad8c23895e50309a07fb411cec7f1ae",
+      "aliases": [
+        "Team Crab"
+      ]
     },
     {
       "id": "team-frog-tint",
@@ -713,7 +716,10 @@
         "mossy-moth": 5,
         "muddy-manta": 2
       },
-      "imageId": "8745ad2ffc1e9eb4acc8b7ace5b6f292"
+      "imageId": "8745ad2ffc1e9eb4acc8b7ace5b6f292",
+      "aliases": [
+        "Team Frog"
+      ]
     },
     {
       "id": "trans-pride-tint",
@@ -881,8 +887,8 @@
     "fc777d4188ec85b2c67a2805cafddc48": "data:image/webp;base64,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"
   },
   "source": {
-    "name": "Palia Wiki (palia.wiki.gg)",
-    "url": "https://palia.wiki.gg/wiki/Tints",
+    "name": "Palia Wiki (paliawiki.org)",
+    "url": "https://paliawiki.org/-/Tints",
     "license": "CC BY-SA 4.0; game assets © Singularity 6"
   },
   "materials": [
