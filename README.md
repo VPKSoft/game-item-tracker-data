@@ -31,6 +31,7 @@ P/
     palia-food-recipes.gitemplate.json
     palia-guild-store-exclusives.gitemplate.json
     palia-maji-market.gitemplate.json
+    palia-nameplates.gitemplate.json
     palia-plushies.gitemplate.json
     palia-potato-pods.gitemplate.json
     palia-roofing.gitemplate.json
